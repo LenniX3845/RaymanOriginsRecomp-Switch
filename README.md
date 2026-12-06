@@ -71,6 +71,10 @@ This source preview includes a candidate fix for rare texture corruption
 after extended play. The fix passed a local regression test. An extended
 Switch run is still pending.
 
+## Additional Info
+
+The Language Can be Changed to your desire you just need to replace the (not yet) Provided localisation File edited by Me
+
 ## Screenshots
 
 ![Rayman Origins world map showing a route across the jungle](media/world-map.png)
