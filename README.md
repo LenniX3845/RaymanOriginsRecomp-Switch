@@ -91,7 +91,7 @@ Overclock is needed / Tested with CPU OC and RAM OC "1785/1933"
   The work includes ReXGlue and NVK integration, input, audio, saves, and
   renderer fixes.
 - Maybe to Me too (lennii) for making it a bit more userfriendly
-- 
+  
 The port's source code is licensed under the [GNU GPL v3](LICENSE). See the
 [third-party notices](THIRD_PARTY_NOTICES.md) for upstream and dependency terms.
 
