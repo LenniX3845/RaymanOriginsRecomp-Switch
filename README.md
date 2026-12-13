@@ -1,6 +1,6 @@
-# RaymanOriginsRecomp-Switch
+# RaymanOriginsRecomp-Switch-Compiled
 
-**An unofficial Nintendo Switch port of Rayman Origins (Xbox 360), built through static recompilation.**
+**An unofficial Nintendo Switch port of Rayman Origins (Xbox 360 (Pl,Ru)), built through static recompilation.**
 
 The build translates the game's PowerPC code for the Switch's ARM64 CPU.
 ReXGlue provides the runtime, and a Vulkan renderer using NVK draws the game
@@ -13,15 +13,15 @@ on the console. This project is independent of Ubisoft and Nintendo.
 [Build the port](#build-the-port) · [Install on Switch](#install-on-switch) · [Project status](#project-status) · [Screenshots](#screenshots) · [Credits and license](#credits-and-license)
 
 > [!IMPORTANT]
-> You'll need a legally obtained Xbox 360 copy of Rayman Origins. The game
-> files, generated code and shaders, and finished NRO stay on your devices.
+> You'll need a legally obtained Xbox 360 copy of the Russian Version from Rayman Origins.
+> The game files, generated code and shaders, and finished NRO stay on your devices.
 
 ## Build the port
 
 1. **Set up Docker and the dependencies.** Follow the
    [Switch build guide](switch/README.md#build-with-docker) for the one-time
    setup. On Windows, open an integrated WSL2 terminal.
-2. **Prepare your game dump.** Put your own extracted Xbox 360 game files
+2. **Prepare your game dump.** Put your own extracted Russian Xbox 360 game files
    in `private/game/`. Compare the SHA-256 of `default.xex` with the hash
    in the build guide. For a GOD dump, use the
    [extraction tool](tools/god_extract.py).
@@ -58,12 +58,13 @@ sdmc:/switch/RaymanOriginsRecomp/
     └── spirv_ubo/
         └── … locally generated .spv shaders
 ```
+4. Install if Needed the Multilanguage Mod to be able to enjoy it in your language.
 
 Diagnostic builds write session logs to `logs/` in the port folder.
 
 ## Project status
 
-| Verified on Switch hardware | Still being tested |
+| Verified on my Switch V2 | Still being tested |
 | --- | --- |
 | Graphics, audio, input, saves, and two-player local co-op | Full playthrough and long-session stability |
 
@@ -73,7 +74,7 @@ Switch run is still pending.
 
 ## Additional Info
 
-The Language Can be Changed to your desire you just need to replace the (not yet) Provided localisation File edited by Me
+Overclock is needed / Tested with CPU OC and RAM OC "1785/1933"
 
 ## Screenshots
 
@@ -89,7 +90,8 @@ The Language Can be Changed to your desire you just need to replace the (not yet
 - **hihoffff** adapted the project for Switch starting in November 2026.
   The work includes ReXGlue and NVK integration, input, audio, saves, and
   renderer fixes.
-
+- Maybe to Me too (lennii) for making it a bit more userfriendly
+- 
 The port's source code is licensed under the [GNU GPL v3](LICENSE). See the
 [third-party notices](THIRD_PARTY_NOTICES.md) for upstream and dependency terms.
 
